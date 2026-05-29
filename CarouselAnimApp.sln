@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35222.181
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CarouselAnimApp", "CarouselAnimApp\CarouselAnimApp.csproj", "{3403BDB1-139E-4CDF-A393-5D749A84424B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3403BDB1-139E-4CDF-A393-5D749A84424B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3403BDB1-139E-4CDF-A393-5D749A84424B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3403BDB1-139E-4CDF-A393-5D749A84424B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3403BDB1-139E-4CDF-A393-5D749A84424B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FF2F226C-846E-4007-9C3D-0E7ED6A3A576}
+	EndGlobalSection
+EndGlobal
